@@ -25,5 +25,14 @@
       "path": "STARRED_TOOLS.md"
     }
   ],
-  "models": []
+  "models": [
+    {
+      "id": "bro-chibi-hunyuan-2.5h",
+      "name": "夏以昼 Q版 3D精模 (混元 2.5H)",
+      "path": "models/cute boy 3d model.glb",
+      "sizeBytes": 20728876,
+      "rawUrl": "https://raw.githubusercontent.com/KK-7k7k/KK-AZhou-Asset-Hub/main/models/cute%20boy%203d%20model.glb",
+      "jsdelivrUrl": "https://cdn.jsdelivr.net/gh/KK-7k7k/KK-AZhou-Asset-Hub@main/models/cute%20boy%203d%20model.glb"
+    }
+  ]
 }
