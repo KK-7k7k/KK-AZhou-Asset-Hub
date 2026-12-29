@@ -27,12 +27,12 @@
   ],
   "models": [
     {
-      "id": "bro-chibi-hunyuan-2.5h",
-      "name": "夏以昼 Q版 3D精模 (混元 2.5H)",
-      "path": "models/cute boy 3d model.glb",
-      "sizeBytes": 20728876,
-      "rawUrl": "https://raw.githubusercontent.com/KK-7k7k/KK-AZhou-Asset-Hub/main/models/cute%20boy%203d%20model.glb",
-      "jsdelivrUrl": "https://cdn.jsdelivr.net/gh/KK-7k7k/KK-AZhou-Asset-Hub@main/models/cute%20boy%203d%20model.glb"
+      "id": "azhou-q3d-color-v2",
+      "name": "夏以昼 Q版 3D彩色精模 (Quad 9904面)",
+      "path": "models/Azhou Q3d model Color.glb",
+      "sizeBytes": 2727840,
+      "rawUrl": "https://raw.githubusercontent.com/KK-7k7k/KK-AZhou-Asset-Hub/main/models/Azhou%20Q3d%20model%20Color.glb",
+      "jsdelivrUrl": "https://cdn.jsdelivr.net/gh/KK-7k7k/KK-AZhou-Asset-Hub@main/models/Azhou%20Q3d%20model%20Color.glb"
     }
   ]
 }
