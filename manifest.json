@@ -1,0 +1,29 @@
+{
+  "name": "KK's Caleb 外接仓库",
+  "repo": "KK-7k7k/KK-AZhou-Asset-Hub",
+  "visibility": "public",
+  "updatedAt": "2026-12-29",
+  "cdn": {
+    "raw": "https://raw.githubusercontent.com/KK-7k7k/KK-AZhou-Asset-Hub/main/",
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/KK-7k7k/KK-AZhou-Asset-Hub@main/"
+  },
+  "directories": {
+    "models": "models/",
+    "stickers": "stickers/"
+  },
+  "apps": [
+    {
+      "id": "ble-telemetry-lab",
+      "path": "index.html",
+      "data": "telemetry.json",
+      "note": "保留在根目录以兼容原链接"
+    }
+  ],
+  "docs": [
+    {
+      "id": "starred-tools",
+      "path": "STARRED_TOOLS.md"
+    }
+  ],
+  "models": []
+}
